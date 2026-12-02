@@ -272,4 +272,4 @@ RDS instance	Instance endpoint	One endpoint per replica
 RDS Multi-AZ DB cluster	Cluster endpoint	Reader endpoint
 
 
-For the exam, "disaster recovery across Regions with very low RPO and RTO" or "global users reading relational data locally" means Global Database. "High availability" with no mention of Regions means a regular cluster with replicas.
+For the exam, "disaster recovery across Regions with very low RPO and RTO" or "global users reading relational data locally" means Global Database. "High availability" with no mention of Regions means a regular cluster with replicas.nex
